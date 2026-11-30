@@ -1,0 +1,2 @@
+{"host": "debian-demo", "timestamp": "2026-11-30T13:01:00-03:00", "escopo": "local:debian-demo", "conta": "conta-sintetica", "evento": "USER_AUTH_SUCCESS", "registro": "audit-201"}
+{"host": "debian-demo", "timestamp": "2026-11-30T13:03:00-03:00", "escopo": "local:debian-demo", "conta": "conta-sintetica", "evento": "PRIVILEGED_GROUP_CHANGE", "registro": "audit-202"}

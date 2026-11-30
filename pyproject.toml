@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autosentinel"
+dynamic = ["version"]
+description = "Triagem defensiva offline de autenticação e privilégio para KaliDefense"
+readme = "docs/triagem.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+autosentinel = "autosentinel.cli:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "autosentinel.__version__"}
+
+[tool.setuptools.packages.find]
+include = ["autosentinel*"]
+namespaces = false

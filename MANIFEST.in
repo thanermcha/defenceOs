@@ -1,0 +1,3 @@
+include docs/triagem.md
+recursive-include tests/fixtures/triagem *.jsonl *.xml
+exclude README.md

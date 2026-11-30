@@ -1,0 +1,24 @@
+<Events>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing"/>
+      <EventID>4624</EventID>
+      <TimeCreated SystemTime="2026-11-30T16:01:00.1234567Z"/>
+      <EventRecordID>401</EventRecordID>
+      <Channel>Security</Channel>
+      <Computer>Windows-Demo.lab.invalid</Computer>
+    </System>
+    <EventData><Data Name="TargetUserName">Operador-Demo</Data><Data Name="TargetDomainName">LAB-DEMO</Data></EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing"/>
+      <EventID>4733</EventID>
+      <TimeCreated SystemTime="2026-11-30T16:03:00.1234567Z"/>
+      <EventRecordID>402</EventRecordID>
+      <Channel>Security</Channel>
+      <Computer>Windows-Demo.lab.invalid</Computer>
+    </System>
+    <EventData><Data Name="SubjectUserName">operador-demo</Data><Data Name="SubjectDomainName">lab-demo</Data><Data Name="TargetSid">S-1-5-32-544</Data><Data Name="MemberSid">S-1-5-21-100-200-300-1010</Data></EventData>
+  </Event>
+</Events>
